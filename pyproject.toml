@@ -1,0 +1,16 @@
+[project]
+name = "disruption-model"
+requires-python = ">=3.12"
+dependencies = [
+    "defusedxml==0.7.1",
+    "openpyxl==3.1.5",
+    "python-dateutil==2.9.0.post0",
+]
+
+[tool.ruff]
+line-length = 99
+target-version = "py312"
+exclude = ["programs/create_user_guide.py"]
+
+[tool.ruff.lint]
+select = ["E", "W", "F", "I"]
